@@ -93,7 +93,11 @@
 
     .skills-list div, .lang-list div {
       background-color: var(--box-bg);
-      color: var(--text-light);
+      
+      /* BUG 1: The text color is set to the exact same color as the background! */
+      /* This makes all the skills and languages completely invisible. */
+      color: var(--box-bg); 
+      
       padding: 0.5rem 1rem;
       border-radius: 20px;
       border: 1px solid var(--border-color);
@@ -116,6 +120,13 @@
       border-left: 4px solid white;
       border-radius: 5px;
       font-family: 'Courier New', Courier, monospace;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+    }
+
+    .edu-li:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
     }
 
     .int-li {
@@ -142,21 +153,6 @@
     .contact a:hover {
       text-decoration: underline;
     }
-    .edu-li {
-    background: var(--box-bg);
-    padding: 1rem;
-    border-left: 4px solid white;
-    border-radius: 5px;
-    font-family: 'Courier New', Courier, monospace;
-    transition: transform 0.2s, box-shadow 0.2s;
-    cursor: pointer;
-    }
-
-    .edu-li:hover {
-    transform: scale(1.05);
-    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
-    }
-
 
     @media (max-width: 600px) {
       header {
@@ -198,6 +194,19 @@
       <h2>About Me</h2>
       <p>Hello! I'm <strong>Chaitanya Sawant</strong>, a first-year B.Tech student specializing in <strong>Artificial Intelligence and Machine Learning</strong>.</p>
       <p>I’m passionate about learning new technologies and applying them in creative ways. Currently, I’m exploring the world of AI and eager to learn more.</p>
+      
+      <button id="helloBtn" onclick="sayHello()" style="padding: 8px 16px; background-color: #4fc3f7; color: black; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; margin-top: 10px;">Say Hello!</button>
+      
+      <script>
+        function sayHello() {
+            // BUG 2: JavaScript is case-sensitive. "getElementByID" has a capital 'D' at the end.
+            // It should be "getElementById". This will cause the button to completely fail.
+            const btn = document.getElementByID('helloBtn');
+            btn.innerText = "Thanks for visiting!";
+            btn.style.backgroundColor = "#81c784";
+        }
+      </script>
+
     </section>
 
     <section id="edu" class="edu">
@@ -252,13 +261,3 @@
   </div>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
