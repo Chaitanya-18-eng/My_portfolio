@@ -10,6 +10,24 @@ gsap.registerPlugin(ScrollTrigger, useGSAP)
 export default function AboutUs() {
   const containerRef = useRef(null)
 
+  const skills = [
+    "Python",
+    "React",
+    "Next.js",
+    "Generative AI",
+    "AI Agents",
+    "FastAPI",
+    "Flask",
+    "Flutter",
+    "Azure",
+    "Tailwind CSS",
+    "Firebase",
+    "n8n Automation",
+    "Git & GitHub",
+    "System Design",
+    "UI/UX Design"
+  ]
+
   useGSAP(() => {
     const tl = gsap.timeline({
       scrollTrigger: {
@@ -36,9 +54,13 @@ export default function AboutUs() {
       { scale: 1, opacity: 1, duration: 1, ease: 'power2.out' },
       '-=0.4'
     )
-  }, { scope: containerRef })
 
-  const skills = ["React", "Three.js", "FastAPI", "Azure Cloud", "crewAI", "Git", "System Design", "UI/UX Design"]
+    tl.fromTo('.about-skill-pill',
+      { scale: 0.9, opacity: 0, y: 15 },
+      { scale: 1, opacity: 1, y: 0, duration: 0.4, stagger: 0.05, ease: 'power2.out' },
+      '-=0.3'
+    )
+  }, { scope: containerRef })
 
   return (
     <div className="bg-background bg-grid min-h-screen text-white font-sans selection:bg-neo-neon selection:text-black">
@@ -62,6 +84,7 @@ export default function AboutUs() {
                   I have a strong foundation in modern technologies including cloud computing, AI Agent Frameworks, and AI-ML, and I am always eager to learn and adapt to new challenges.
                 </p>
                 
+                {/* Highlights / Stats */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-12">
                   <div className="p-6 border-4 border-black shadow-[4px_4px_0px_#000] hover:translate-x-1 hover:translate-y-1 hover:shadow-none hover:bg-neo-yellow hover:text-black transition-all bg-neo-charcoal-card text-white">
                     <h3 className="text-2xl font-black mb-1 uppercase tracking-tighter">2x Hackathon</h3>
@@ -80,6 +103,24 @@ export default function AboutUs() {
                     <p className="text-xs uppercase tracking-widest opacity-70">Web Solutions</p>
                   </div>
                 </div>
+
+                {/* Skills Badges Section */}
+                <div className="mt-12 pt-6 border-t-2 border-black/60">
+                  <span className="text-xs font-black uppercase tracking-widest text-neo-neon block mb-4">
+                    // Technical Skills & Arsenal
+                  </span>
+                  <div className="flex flex-wrap gap-3">
+                    {skills.map((skill, i) => (
+                      <span 
+                        key={i} 
+                        className="about-skill about-skill-pill bg-neo-charcoal-card text-white px-4 py-2 text-sm font-black uppercase border-2 border-black hover:bg-neo-yellow hover:text-black hover:-translate-y-1 hover:shadow-[4px_4px_0px_#000] active:translate-y-0 active:shadow-none transition-all cursor-pointer shadow-[2px_2px_0px_#000]"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
               </div>
             </div>
 

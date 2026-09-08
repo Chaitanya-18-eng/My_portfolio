@@ -7,7 +7,23 @@ gsap.registerPlugin(ScrollTrigger, useGSAP)
 
 export default function AboutMe() {
   const containerRef = useRef(null)
-  const skills = ["React", "Three.js", "FastAPI", "Azure Cloud", "crewAI", "Git", "System Design", "UI/UX Design"]
+  const skills = [
+    "Python",
+    "React",
+    "Next.js",
+    "Generative AI",
+    "AI Agents",
+    "FastAPI",
+    "Flask",
+    "Flutter",
+    "Azure",
+    "Tailwind CSS",
+    "Firebase",
+    "n8n Automation",
+    "Git & GitHub",
+    "System Design",
+    "UI/UX Design"
+  ]
 
   useGSAP(() => {
     const tl = gsap.timeline({
@@ -139,7 +155,7 @@ export default function AboutMe() {
             {skills.map((skill, i) => (
               <span 
                 key={i} 
-                className="about-skill bg-neo-charcoal-card text-white px-4 py-2 text-sm font-black uppercase border-2 border-black hover:bg-neo-neon hover:text-black transition-all cursor-pointer shadow-[2px_2px_0px_#000]"
+                className="about-skill bg-neo-charcoal-card text-white px-4 py-2 text-sm font-black uppercase border-2 border-black hover:bg-neo-yellow hover:text-black hover:-translate-y-1 hover:shadow-[4px_4px_0px_#000] active:translate-y-0 active:shadow-none transition-all cursor-pointer shadow-[2px_2px_0px_#000]"
               >
                 {skill}
               </span>

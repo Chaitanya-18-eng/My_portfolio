@@ -15,23 +15,28 @@ body {
 }
 
 .bg-background {
-  background-color: #141416 !important;
+  background-color: #141416;
 }
 
 .text-foreground {
-  color: #ffffff !important;
+  color: #ffffff;
 }
 
 .bg-neo-charcoal {
-  background-color: #141416 !important;
+  background-color: #141416;
 }
 
 .bg-neo-charcoal-card {
-  background-color: #1b1b1f !important;
+  background-color: #1b1b1f;
 }
 
 .bg-neo-charcoal-light {
-  background-color: #26262c !important;
+  background-color: #26262c;
+}
+
+.about-skill:hover {
+  background-color: #FFDE59 !important;
+  color: #000000 !important;
 }
 
 @layer base {
