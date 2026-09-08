@@ -20,11 +20,11 @@ const workHistory = [
       'Performing deep-dive statistical analysis on travel booking trends, vendor shifts, and product mix.',
       'Collaborating with cross-functional stakeholders to translate analytical findings into strategic decisions.'
     ],
-    skills: ['Data Analytics', 'Python', 'BI Dashboards', 'Statistical Modeling', 'Business Intelligence']
+    skills: ['Data Analytics', 'Python', 'Statistical Modeling', 'Business Intelligence']
   },
   {
     id: '02',
-    role: 'Cloud Coordinator & Tech Lead',
+    role: 'Cloud Coordinator',
     company: 'GDGoC_ZCOER (Google Developer Groups on Campus)',
     period: 'Oct 2025 – Present',
     type: 'Leadership',
@@ -33,10 +33,10 @@ const workHistory = [
     description: 'Leading cloud architecture initiatives, technical education, and hands-on workshops for 200+ student developers at Zeal College of Engineering & Research.',
     highlights: [
       'Orchestrated technical workshops including "All About Git Basics" and Google Cloud Fundamentals.',
-      'Mentored emerging student developers in cloud deployment, modern DevOps pipelines, and AI integration.',
-      'Fostered active industry-student developer community engagement through collaborative hackathons.'
+      'Mentored emerging student developers in Git, Github, and Generative AI.',
+      'Fostered active industry-student developer community engagement through collaborative talks'
     ],
-    skills: ['Cloud Computing', 'Community Leadership', 'Git & GitHub', 'DevOps', 'Technical Speaking']
+    skills: ['Cloud Computing', 'Community Leadership', 'Git & GitHub', 'Technical Speaking']
   },
   {
     id: '03',
