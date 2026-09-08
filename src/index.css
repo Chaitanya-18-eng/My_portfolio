@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #141416;
+  --color-card: #1b1b1f;
+  --color-card-light: #26262c;
+  --color-foreground: #ffffff;
+}
+
+body {
+  background-color: #141416 !important;
+  color: #ffffff !important;
+}
+
+.bg-background {
+  background-color: #141416 !important;
+}
+
+.text-foreground {
+  color: #ffffff !important;
+}
+
+.bg-neo-charcoal {
+  background-color: #141416 !important;
+}
+
+.bg-neo-charcoal-card {
+  background-color: #1b1b1f !important;
+}
+
+.bg-neo-charcoal-light {
+  background-color: #26262c !important;
+}
+
+@layer base {
+  body {
+    background-color: #141416;
+    color: #ffffff;
+  }
+  @media (pointer: fine) {
+    * {
+      cursor: none !important;
+    }
+  }
+}
+
+.neobrutal {
+  background-color: #1b1b1f;
+  border: 3px solid #000000;
+  box-shadow: 4px 4px 0px #000000;
+  color: #ffffff;
+}
+
+.bg-grid {
+  background-size: 50px 50px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-position: center center;
+}
+
+/* Custom Scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #141416;
+  border-left: 3px solid #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFDE59;
+  border: 3px solid #000000;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00FFFF;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 15s linear infinite;
+}
